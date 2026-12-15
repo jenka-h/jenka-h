@@ -7,9 +7,14 @@
 ---
 
 <pre>
-    🎓 Informatics Engineering student at ITB 
-    💻 Operating Systems Lab Assistant at ITB Parallel & Distributed Systems Lab
-    ⚙️ Interest: systems programming, distributed infrastructure, full-stack engineering, machine learning
+    🎓 Informatics Engineering Student @ ITB
+    💻 Lab Assistant @ ITB Parallel & Distributed Systems Lab
+    ⚙️ Interest:
+       • Linux & Networking
+       • Distributed Systems
+       • Full-Stack Engineering
+       • Machine Learning
+       • Infrastructure
 </pre>
 
 ---
